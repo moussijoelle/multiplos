@@ -1,26 +1,25 @@
-﻿# Detector de múltiplos
+# Detector de múltiplos
 
-Comprueba si un número es múltiplo de otro (resto 0).
+¿El dividendo es múltiplo del divisor? Resto 0 = sí.
 
 ## Qué hace
 
-- Inputs dividendo y divisor
-- Indica si es múltiplo o no
+- Dos campos
+- Mensaje de resultado
 
 ## Cómo probarlo
 
-Abre `index.html` o la demo.
+Abre `index.html`.
 
 Demo: https://moussijoelle.github.io/multiplos/
 
 ## Cómo lo construí
 
-- HTML + JavaScript (`app.js`)
-- Operador módulo `%`
+Operador `%` en `app.js`.
 
 ## Cómo verificarlo
 
-Sin tests. Pruebo 10/5 (sí) y 10/3 (no).
+10 y 5 (sí), 10 y 3 (no).
 
 ---
 
